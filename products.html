@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop All Products - StyleHub</title>
+    <meta name="description" content="Browse our complete collection of fashion products. Filter by category, size, color, and price to find your perfect style.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header (Same as index.html) -->
+    <header class="main-header">
+        <!-- Copy from index.html -->
+    </header>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol>
+                <li><a href="index.html">Home</a></li>
+                <li><span>Shop</span></li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- Products Page -->
+    <main class="products-page">
+        <div class="container">
+            <h1 class="page-title">All Products</h1>
+            
+            <div class="products-layout">
+                <!-- Filters Sidebar -->
+                <aside class="filters-sidebar" aria-label="Product Filters">
+                    <!-- Mobile Filters Toggle -->
+                    <button class="filters-toggle" aria-expanded="false" aria-controls="filters-panel">
+                        <i class="fas fa-filter"></i> Filters
+                    </button>
+                    
+                    <div class="filters-panel" id="filters-panel">
+                        <!-- Clear All Filters -->
+                        <div class="filters-header">
+                            <h2>Filters</h2>
+                            <button class="clear-filters">Clear All</button>
+                        </div>
+                        
+                        <!-- Category Filter -->
+                        <div class="filter-group">
+                            <h3>Category</h3>
+                            <ul class="filter-list">
+                                <li>
+                                    <input type="checkbox" id="cat-men" name="category" value="men">
+                                    <label for="cat-men">Men's Clothing</label>
+                                </li>
+                                <li>
+                                    <input type="checkbox" id="cat-women" name="category" value="women">
+                                    <label for="cat-women">Women's Clothing</label>
+                                </li>
+                                <li>
+                                    <input type="checkbox" id="cat-kids" name="category" value="kids">
+                                    <label for="cat-kids">Kids</label>
+                                </li>
+                                <li>
+                                    <input type="checkbox" id="cat-accessories" name="category" value="accessories">
+                                    <label for="cat-accessories">Accessories</label>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Price Filter -->
+                        <div class="filter-group">
+                            <h3>Price Range</h3>
+                            <div class="price-range">
+                                <input type="range" min="0" max="500" value="500" class="price-slider" id="price-slider">
+                                <div class="price-values">
+                                    <span>$0</span>
+                                    <span id="max-price">$500+</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Size Filter -->
+                        <div class="filter-group">
+                            <h3>Size</h3>
+                            <div class="size-options">
+                                <input type="checkbox" id="size-xs" name="size" value="XS">
+                                <label for="size-xs" class="size-option">XS</label>
+                                
+                                <input type="checkbox" id="size-s" name="size" value="S">
+                                <label for="size-s" class="size-option">S</label>
+                                
+                                <input type="checkbox" id="size-m" name="size" value="M">
+                                <label for="size-m" class="size-option">M</label>
+                                
+                                <input type="checkbox" id="size-l" name="size" value="L">
+                                <label for="size-l" class="size-option">L</label>
+                                
+                                <input type="checkbox" id="size-xl" name="size" value="XL">
+                                <label for="size-xl" class="size-option">XL</label>
+                            </div>
+                        </div>
+                        
+                        <!-- Color Filter -->
+                        <div class="filter-group">
+                            <h3>Color</h3>
+                            <div class="color-options">
+                                <input type="checkbox" id="color-black" name="color" value="black">
+                                <label for="color-black" class="color-option black" title="Black"></label>
+                                
+                                <input type="checkbox" id="color-white" name="color" value="white">
+                                <label for="color-white" class="color-option white" title="White"></label>
+                                
+                                <input type="checkbox" id="color-red" name="color" value="red">
+                                <label for="color-red" class="color-option red" title="Red"></label>
+                                
+                                <input type="checkbox" id="color-blue" name="color" value="blue">
+                                <label for="color-blue" class="color-option blue" title="Blue"></label>
+                                
+                                <input type="checkbox" id="color-green" name="color" value="green">
+                                <label for="color-green" class="color-option green" title="Green"></label>
+                            </div>
+                        </div>
+                        
+                        <!-- Apply Filters Button -->
+                        <button class="btn-primary apply-filters">Apply Filters</button>
+                    </div>
+                </aside>
+
+                <!-- Products Grid -->
+                <section class="products-main" aria-label="Products">
+                    <!-- Products Header -->
+                    <div class="products-header">
+                        <p class="results-count" id="results-count">Loading products...</p>
+                        <div class="sort-options">
+                            <label for="sort-by">Sort by:</label>
+                            <select id="sort-by" aria-label="Sort products">
+                                <option value="featured">Featured</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="name-asc">Name: A to Z</option>
+                                <option value="name-desc">Name: Z to A</option>
+                                <option value="newest">Newest</option>
+                                <option value="best-selling">Best Selling</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <!-- Products Grid -->
+                    <div class="product-grid" id="products-grid">
+                        <!-- Products loaded via JavaScript -->
+                    </div>
+                    
+                    <!-- Loading Indicator -->
+                    <div class="loading-indicator" id="loading-indicator">
+                        <i class="fas fa-spinner fa-spin"></i> Loading more products...
+                    </div>
+                    
+                    <!-- No Results Message -->
+                    <div class="no-results" id="no-results" style="display: none;">
+                        <p>No products match your filters. Try adjusting your search criteria.</p>
+                        <button class="btn-secondary clear-search">Clear Filters</button>
+                    </div>
+                    
+                    <!-- Pagination -->
+                    <nav class="pagination" aria-label="Product pagination">
+                        <button class="page-btn prev" aria-label="Previous page" disabled>
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <div class="page-numbers">
+                            <!-- Pages loaded dynamically -->
+                        </div>
+                        <button class="page-btn next" aria-label="Next page">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </nav>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <address class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Fashion Street, New York, NY 10001</p>
+                        <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                        <p><i class="fas fa-envelope"></i> info@stylehub.com</p>
+                    </address>
+                </div>    
+            </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/product-filter.js"></script>
+</body>
+</html>

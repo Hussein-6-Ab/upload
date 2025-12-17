@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleHub - Premium Fashion E-commerce</title>
+    <meta name="description" content="Shop the latest fashion trends at StyleHub. Quality clothing for men, women, and kids with free shipping on orders over $50.">
+    <meta name="keywords" content="fashion, clothing, e-commerce, shop, style, clothes, online shopping">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="assets/icons/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Skip to Content Link (Accessibility) -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="main-header" role="banner">
+        <div class="container">
+            <!-- Top Bar -->
+            <div class="header-top">
+                <div class="logo">
+                    <a href="index.html" aria-label="StyleHub Home">
+                        <img src="images/logo.png" alt="StyleHub Logo" width="40" height="40">
+                        <span>StyleHub</span>
+                    </a>
+                </div>
+                
+                <!-- Search -->
+                <div class="search-bar">
+                    <input type="text" placeholder="Search for products, brands..." id="search-input" aria-label="Search products">
+                    <button id="search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+                </div>
+                
+                <!-- User Actions -->
+                <div class="header-actions">
+                    <a href="login.html" class="action-link" aria-label="Account"><i class="fas fa-user"></i><span class="action-text">Account</span></a>
+                    <a href="wishlist.html" class="action-link" aria-label="Wishlist"><i class="fas fa-heart"></i><span class="action-text">Wishlist</span></a>
+                    <a href="cart.html" class="action-link cart-link" aria-label="Shopping Cart">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="action-text">Cart</span>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="main-nav" role="navigation" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li class="dropdown">
+                        <a href="products.html" aria-haspopup="true" aria-expanded="false">
+                            Shop <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-menu" role="menu">
+                            <li><a href="products.html?category=men">Men's Clothing</a></li>
+                            <li><a href="products.html?category=women">Women's Clothing</a></li>
+                            <li><a href="products.html?category=kids">Kids</a></li>
+                            <li><a href="products.html?category=accessories">Accessories</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="products.html?category=new">New Arrivals</a></li>
+                    <li><a href="products.html?category=sale">Sale</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" role="banner" aria-label="Summer Collection Promotion">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Summer Collection 2024</h1>
+                    <p>Up to 50% off on trending outfits. Limited time offer!</p>
+                    <a href="products.html?category=sale" class="btn-primary">Shop Now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories section-padding" aria-label="Product Categories">
+            <div class="container">
+                <h2 class="section-title">Shop by Category</h2>
+                <div class="category-grid">
+                    <article class="category-card">
+                        <a href="products.html?category=men" aria-label="Men's Clothing">
+                            <img src="images/categories/men.jpg" alt="Men's fashion collection" loading="lazy">
+                            <div class="category-overlay">
+                                <h3>Men</h3>
+                                <p>Shop Now</p>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="category-card">
+                        <a href="products.html?category=women" aria-label="Women's Clothing">
+                            <img src="images/categories/women.jpg" alt="Women's fashion collection" loading="lazy">
+                            <div class="category-overlay">
+                                <h3>Women</h3>
+                                <p>Shop Now</p>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="category-card">
+                        <a href="products.html?category=kids" aria-label="Kids Clothing">
+                            <img src="images/categories/kids.jpg" alt="Kids clothing collection" loading="lazy">
+                            <div class="category-overlay">
+                                <h3>Kids</h3>
+                                <p>Shop Now</p>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="category-card">
+                        <a href="products.html?category=accessories" aria-label="Accessories">
+                            <img src="images/categories/accessories.jpg" alt="Fashion accessories" loading="lazy">
+                            <div class="category-overlay">
+                                <h3>Accessories</h3>
+                                <p>Shop Now</p>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="featured-products section-padding" aria-label="Featured Products">
+            <div class="container">
+                <h2 class="section-title">Featured Products</h2>
+                <div class="product-grid" id="featured-products">
+                    <!-- Products loaded via JavaScript -->
+                </div>
+                <div class="text-center">
+                    <a href="products.html" class="btn-secondary">View All Products</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Offers -->
+        <section class="offers" aria-label="Special Offers">
+            <div class="container">
+                <div class="offer-grid">
+                    <div class="offer-card">
+                        <i class="fas fa-truck"></i>
+                        <h3>Free Shipping</h3>
+                        <p>On orders over $50</p>
+                    </div>
+                    <div class="offer-card">
+                        <i class="fas fa-undo"></i>
+                        <h3>30-Day Returns</h3>
+                        <p>Easy return policy</p>
+                    </div>
+                    <div class="offer-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Secure Payment</h3>
+                        <p>100% secure checkout</p>
+                    </div>
+                    <div class="offer-card">
+                        <i class="fas fa-headset"></i>
+                        <h3>24/7 Support</h3>
+                        <p>Dedicated customer service</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter" aria-label="Newsletter Subscription">
+            <div class="container">
+                <h2>Stay Updated</h2>
+                <p>Subscribe to our newsletter for latest offers and fashion trends</p>
+                <form id="newsletter-form" aria-label="Newsletter subscription form">
+                    <input type="email" placeholder="Enter your email" required aria-label="Email address">
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                </form>
+                <p class="newsletter-note">By subscribing, you agree to our Privacy Policy</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>StyleHub</h3>
+                    <p>Your premier destination for fashion. Quality clothing for everyone with style and comfort.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Shop</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="shipping.html">Shipping Policy</a></li>
+                        <li><a href="returns.html">Returns & Exchanges</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <address class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Fashion Street, New York, NY 10001</p>
+                        <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                        <p><i class="fas fa-envelope"></i> info@stylehub.com</p>
+                    </address>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 StyleHub. All rights reserved.</p>
+                <div class="payment-methods" aria-label="Accepted payment methods">
+                    <i class="fab fa-cc-visa" aria-label="Visa"></i>
+                    <i class="fab fa-cc-mastercard" aria-label="Mastercard"></i>
+                    <i class="fab fa-cc-amex" aria-label="American Express"></i>
+                    <i class="fab fa-cc-paypal" aria-label="PayPal"></i>
+                    <i class="fab fa-cc-apple-pay" aria-label="Apple Pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - StyleHub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header (Same as index.html) -->
+    <header class="main-header">
+        <!-- Copy from index.html -->
+    </header>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol>
+                <li><a href="index.html">Home</a></li>
+                <li><span>Shopping Cart</span></li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- Cart Page -->
+    <main class="cart-page section-padding">
+        <div class="container">
+            <h1 class="page-title">Shopping Cart</h1>
+            
+            <div class="cart-container">
+                <!-- Empty Cart Message -->
+                <div class="empty-cart" id="empty-cart-message">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h2>Your cart is empty</h2>
+                    <p>Looks like you haven't added any items to your cart yet.</p>
+                    <a href="products.html" class="btn-primary">Continue Shopping</a>
+                </div>
+                
+                <!-- Cart with Items -->
+                <div class="cart-with-items" id="cart-with-items" style="display: none;">
+                    <div class="cart-items-section">
+                        <!-- Cart Items Header -->
+                        <div class="cart-header">
+                            <h2>Your Items (<span id="cart-items-count">0</span>)</h2>
+                            <button class="clear-cart" id="clear-cart">Clear Cart</button>
+                        </div>
+                        
+                        <!-- Cart Items -->
+                        <div class="cart-items" id="cart-items">
+                            <!-- Cart items loaded via JavaScript -->
+                        </div>
+                        
+                        <!-- Continue Shopping -->
+                        <div class="continue-shopping">
+                            <a href="products.html" class="btn-secondary">
+                                <i class="fas fa-arrow-left"></i> Continue Shopping
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Order Summary -->
+                    <aside class="cart-summary" aria-label="Order Summary">
+                        <h2>Order Summary</h2>
+                        
+                        <div class="summary-details">
+                            <div class="summary-row">
+                                <span>Subtotal</span>
+                                <span id="cart-subtotal">$0.00</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Shipping</span>
+                                <span id="cart-shipping">Calculated at checkout</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Tax</span>
+                                <span id="cart-tax">$0.00</span>
+                            </div>
+                            <div class="summary-row total">
+                                <span>Total</span>
+                                <span id="cart-total">$0.00</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Promo Code -->
+                        <div class="promo-code">
+                            <input type="text" placeholder="Enter promo code" id="promo-code-input">
+                            <button id="apply-promo" class="btn-secondary">Apply</button>
+                        </div>
+                        
+                        <!-- Checkout Button -->
+                        <a href="checkout.html" class="btn-primary checkout-btn">Proceed to Checkout</a>
+                        
+                        <!-- Additional Info -->
+                        <div class="cart-info">
+                            <p><i class="fas fa-lock"></i> Secure checkout</p>
+                            <p><i class="fas fa-shield-alt"></i> SSL encrypted</p>
+                            <p><i class="fas fa-credit-card"></i> Multiple payment options</p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+            
+            <!-- Recently Viewed -->
+            <section class="recently-viewed">
+                <h2>Recently Viewed</h2>
+                <div class="product-grid" id="recently-viewed">
+                    <!-- Recently viewed products -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <address class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Fashion Street, New York, NY 10001</p>
+                        <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                        <p><i class="fas fa-envelope"></i> info@stylehub.com</p>
+                    </address>
+                </div>    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

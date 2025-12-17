@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frequently Asked Questions - StyleHub</title>
+    <meta name="description" content="Find answers to common questions about ordering, shipping, returns, and more at StyleHub.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header (Same as index.html) -->
+    <header class="main-header">
+        <!-- Copy header from index.html -->
+    </header>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol>
+                <li><a href="index.html">Home</a></li>
+                <li><span>FAQ</span></li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- FAQ Page Content -->
+    <main class="faq-page section-padding">
+        <div class="container">
+            <div class="faq-header">
+                <h1 class="page-title">Frequently Asked Questions</h1>
+                <p class="page-subtitle">Find quick answers to common questions about shopping at StyleHub</p>
+                
+                <!-- Search FAQs -->
+                <div class="faq-search">
+                    <input type="text" placeholder="Search FAQs..." id="faq-search-input">
+                    <button id="faq-search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- FAQ Categories -->
+            <div class="faq-categories">
+                <button class="faq-category active" data-category="all">All Questions</button>
+                <button class="faq-category" data-category="ordering">Ordering</button>
+                <button class="faq-category" data-category="shipping">Shipping & Delivery</button>
+                <button class="faq-category" data-category="returns">Returns & Exchanges</button>
+                <button class="faq-category" data-category="payment">Payment</button>
+                <button class="faq-category" data-category="account">Account & Profile</button>
+                <button class="faq-category" data-category="products">Products & Sizing</button>
+            </div>
+
+            <!-- FAQ Content -->
+            <div class="faq-content">
+                <!-- Ordering FAQs -->
+                <section class="faq-section" data-category="ordering">
+                    <h2>Ordering</h2>
+                    <div class="faq-list">
+                        <details class="faq-item" open>
+                            <summary>How do I place an order?</summary>
+                            <div class="faq-answer">
+                                <p>To place an order:</p>
+                                <ol>
+                                    <li>Browse our products and select items you'd like to purchase</li>
+                                    <li>Click "Add to Cart" for each item</li>
+                                    <li>When ready, click the shopping bag icon in the header</li>
+                                    <li>Review your cart and click "Proceed to Checkout"</li>
+                                    <li>Enter your shipping and payment information</li>
+                                    <li>Review your order and click "Place Order"</li>
+                                </ol>
+                                <p>You'll receive an order confirmation email once your order is placed.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>Can I modify or cancel my order?</summary>
+                            <div class="faq-answer">
+                                <p>You can modify or cancel your order within 1 hour of placing it, as long as it hasn't been shipped yet. To do so:</p>
+                                <ul>
+                                    <li>Go to "My Account" > "Order History"</li>
+                                    <li>Find the order you want to modify/cancel</li>
+                                    <li>Click "Modify Order" or "Cancel Order"</li>
+                                </ul>
+                                <p>If your order has already shipped, you'll need to wait for delivery and then initiate a return.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>How do I use a promo code?</summary>
+                            <div class="faq-answer">
+                                <p>To use a promo code:</p>
+                                <ol>
+                                    <li>Add items to your cart</li>
+                                    <li>Go to your cart</li>
+                                    <li>Enter your promo code in the "Promo Code" field</li>
+                                    <li>Click "Apply"</li>
+                                    <li>The discount will be applied to your order total</li>
+                                </ol>
+                                <p><strong>Note:</strong> Promo codes are case-sensitive and may have expiration dates or minimum purchase requirements.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>Do you offer gift wrapping?</summary>
+                            <div class="faq-answer">
+                                <p>Yes! We offer premium gift wrapping for $4.99 per item. During checkout:</p>
+                                <ol>
+                                    <li>Select "Add Gift Wrapping" for each item you want wrapped</li>
+                                    <li>You can add a personalized gift message (up to 200 characters)</li>
+                                    <li>The item will arrive in our signature gift box with tissue paper and ribbon</li>
+                                </ol>
+                            </div>
+                        </details>
+                    </div>
+                </section>
+
+                <!-- Shipping & Delivery FAQs -->
+                <section class="faq-section" data-category="shipping">
+                    <h2>Shipping & Delivery</h2>
+                    <div class="faq-list">
+                        <details class="faq-item">
+                            <summary>What shipping options do you offer?</summary>
+                            <div class="faq-answer">
+                                <p>We offer several shipping options:</p>
+                                <table class="shipping-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Service</th>
+                                            <th>Delivery Time</th>
+                                            <th>Cost</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Standard Shipping</td>
+                                            <td>3-5 business days</td>
+                                            <td>$4.99 (Free on orders over $50)</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Express Shipping</td>
+                                            <td>1-2 business days</td>
+                                            <td>$12.99</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Next Day Delivery</td>
+                                            <td>Next business day</td>
+                                            <td>$24.99</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>Do you ship internationally?</summary>
+                            <div class="faq-answer">
+                                <p>Yes, we ship to over 30 countries worldwide. International shipping takes 7-14 business days and costs vary by destination. During checkout, enter your address to see available shipping options and costs for your location.</p>
+                                <p><strong>Important:</strong> International orders may be subject to customs duties and taxes, which are the responsibility of the recipient.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>How can I track my order?</summary>
+                            <div class="faq-answer">
+                                <p>You can track your order in several ways:</p>
+                                <ul>
+                                    <li><strong>Order Confirmation Email:</strong> Click the tracking link in your order confirmation email</li>
+                                    <li><strong>Your Account:</strong> Log in and go to "Order History" to view tracking information</li>
+                                    <li><strong>Tracking Page:</strong> Use the tracking number provided in your shipping confirmation email on the carrier's website</li>
+                                </ul>
+                                <p>Tracking information is typically available within 24 hours of your order shipping.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>What if I'm not home for delivery?</summary>
+                            <div class="faq-answer">
+                                <p>If you're not home for delivery:</p>
+                                <ul>
+                                    <li>The carrier will leave a delivery attempt notice</li>
+                                    <li>You can reschedule delivery for another day</li>
+                                    <li>Pick up the package from a local carrier facility</li>
+                                    <li>Request delivery to a neighbor or secure location</li>
+                                </ul>
+                                <p>Packages are typically held at the carrier facility for 5-7 business days before being returned to us.</p>
+                            </div>
+                        </details>
+                    </div>
+                </section>
+
+                <!-- Returns & Exchanges FAQs -->
+                <section class="faq-section" data-category="returns">
+                    <h2>Returns & Exchanges</h2>
+                    <div class="faq-list">
+                        <details class="faq-item">
+                            <summary>What is your return policy?</summary>
+                            <div class="faq-answer">
+                                <p>We offer a 30-day return policy from the date of delivery:</p>
+                                <ul>
+                                    <li>Items must be unworn, unwashed, and in original condition with tags attached</li>
+                                    <li>Returns are free for orders over $50 (a $6.99 return fee applies for orders under $50)</li>
+                                    <li>Refunds are issued to the original payment method within 7-10 business days</li>
+                                    <li>Sale items and clearance items are final sale and cannot be returned</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>How do I initiate a return?</summary>
+                            <div class="faq-answer">
+                                <p>To initiate a return:</p>
+                                <ol>
+                                    <li>Log into your account and go to "Order History"</li>
+                                    <li>Select the order containing the item(s) you want to return</li>
+                                    <li>Click "Start Return"</li>
+                                    <li>Select the items and reason for return</li>
+                                    <li>Choose to receive a refund or store credit</li>
+                                    <li>Print your prepaid return label (if applicable)</li>
+                                    <li>Package the items securely and attach the return label</li>
+                                    <li>Drop off at any authorized carrier location</li>
+                                </ol>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>How do exchanges work?</summary>
+                            <div class="faq-answer">
+                                <p>For exchanges (size or color):</p>
+                                <ol>
+                                    <li>Initiate a return as described above</li>
+                                    <li>Select "Exchange" as your return reason</li>
+                                    <li>Choose the new size or color you want</li>
+                                    <li>If the new item costs more, you'll need to pay the difference</li>
+                                    <li>If it costs less, you'll receive a refund for the difference</li>
+                                    <li>The exchange item will ship once we receive your return</li>
+                                </ol>
+                                <p>Exchanges typically take 10-14 business days to complete.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>What if my item is defective or damaged?</summary>
+                            <div class="faq-answer">
+                                <p>If you receive a defective or damaged item:</p>
+                                <ul>
+                                    <li>Contact our customer service within 7 days of delivery</li>
+                                    <li>Provide photos of the defect or damage</li>
+                                    <li>We'll arrange for a free return and replacement</li>
+                                    <li>We may offer a full refund if the item is no longer available</li>
+                                </ul>
+                                <p>We apologize for any inconvenience and will make it right!</p>
+                            </div>
+                        </details>
+                    </div>
+                </section>
+
+                <!-- Payment FAQs -->
+                <section class="faq-section" data-category="payment">
+                    <h2>Payment</h2>
+                    <div class="faq-list">
+                        <details class="faq-item">
+                            <summary>What payment methods do you accept?</summary>
+                            <div class="faq-answer">
+                                <p>We accept the following payment methods:</p>
+                                <ul>
+                                    <li>All major credit cards (Visa, Mastercard, American Express, Discover)</li>
+                                    <li>PayPal</li>
+                                    <li>Apple Pay</li>
+                                    <li>Google Pay</li>
+                                    <li>Shop Pay</li>
+                                    <li>StyleHub Gift Cards</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>Is my payment information secure?</summary>
+                            <div class="faq-answer">
+                                <p>Yes, your payment information is completely secure:</p>
+                                <ul>
+                                    <li>We use 256-bit SSL encryption for all transactions</li>
+                                    <li>We are PCI DSS compliant</li>
+                                    <li>We never store your full credit card information on our servers</li>
+                                    <li>All payments are processed through secure, certified payment gateways</li>
+                                    <li>You can see the padlock icon in your browser address bar during checkout</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>When will my card be charged?</summary>
+                            <div class="faq-answer">
+                                <p>Your card is authorized when you place your order, but the actual charge occurs when your order ships. If you cancel your order before it ships, the authorization will be released within 3-5 business days (depending on your bank).</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>Do you offer installment payments?</summary>
+                            <div class="faq-answer">
+                                <p>Yes, we offer installment payment options through:</p>
+                                <ul>
+                                    <li><strong>Klarna:</strong> Pay in 4 interest-free installments</li>
+                                    <li><strong>Afterpay:</strong> Split your purchase into 4 payments</li>
+                                    <li><strong>Affirm:</strong> Choose from 3, 6, or 12-month payment plans</li>
+                                </ul>
+                                <p>These options are available at checkout for qualifying orders.</p>
+                            </div>
+                        </details>
+                    </div>
+                </section>
+
+                <!-- More FAQ sections can be added similarly -->
+
+                <!-- Still Have Questions -->
+                <div class="faq-support">
+                    <div class="support-card">
+                        <i class="fas fa-question-circle"></i>
+                        <h3>Still Have Questions?</h3>
+                        <p>Can't find what you're looking for? Our support team is here to help.</p>
+                        <a href="contact.html" class="btn-primary">Contact Support</a>
+                    </div>
+                    <div class="support-card">
+                        <i class="fas fa-comments"></i>
+                        <h3>Live Chat Support</h3>
+                        <p>Get instant help from our support agents via live chat.</p>
+                        <button class="btn-secondary" id="start-chat">Start Live Chat</button>
+                    </div>
+                    <div class="support-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Call Us</h3>
+                        <p>Speak directly with a customer service representative.</p>
+                        <a href="tel:+11234567890" class="btn-outline">+1 (123) 456-7890</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <address class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Fashion Street, New York, NY 10001</p>
+                        <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                        <p><i class="fas fa-envelope"></i> info@stylehub.com</p>
+                    </address>
+                </div>
+                    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/faq.js"></script>
+</body>
+</html>
